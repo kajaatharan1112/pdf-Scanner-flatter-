@@ -1,0 +1,78 @@
+name: ai_doc_scanner
+description: AI-powered document scanner with OCR, Gemini correction, and PDF export.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+  flutter: '>=3.24.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Navigation
+  go_router: ^14.2.7
+
+  # Environment / secrets
+  flutter_dotenv: ^5.1.0
+
+  # OCR
+  google_mlkit_text_recognition: ^0.13.0
+  image: ^4.2.0
+  flutter_image_compress: ^2.3.0
+
+  # Camera
+  camera: ^0.11.0+2
+  permission_handler: ^11.3.1
+
+  # AI
+  google_generative_ai: ^0.4.6
+
+  # PDF
+  pdf: ^3.11.1
+  printing: ^5.13.1
+
+  # Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.4
+
+  # Animations / UI
+  flutter_animate: ^4.5.0
+  lottie: ^3.1.2
+  animations: ^2.0.11
+  shimmer: ^3.0.0
+
+  # Typography / Icons
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.10+1
+  cached_network_image: ^3.4.1
+
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.4.2
+  equatable: ^2.0.5
+  file_picker: ^10.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+    - assets/animations/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/animations/icon.png"
+  remove_alpha_ios: true
